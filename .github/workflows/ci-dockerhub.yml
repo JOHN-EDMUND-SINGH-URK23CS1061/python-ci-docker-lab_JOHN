@@ -1,0 +1,10 @@
+name: ci-dockerhub
+on:
+  push:
+    branches: [ "main" ]
+jobs:
+  build-test-push:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
